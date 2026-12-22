@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">ShareAPK</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_web">Web</string>
+    <string name="nav_exports">Exports</string>
+    <string name="action_send_web">Send on Web</string>
+    <string name="web_start_server">Start Website</string>
+    <string name="web_stop_server">Stop Website</string>
+    <string name="action_search_apps">Search apps or package name</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_refresh">Refresh app list</string>
+    <string name="action_select_mode">Select multiple apps</string>
+    <string name="action_sort">Sort apps</string>
+    <string name="action_share">Share</string>
+    <string name="action_share_apk">Share APK</string>
+    <string name="action_share_bundle">Share Bundle (.apks)</string>
+    <string name="action_share_zip">Share as ZIP</string>
+    <string name="action_save_device">Save to Device</string>
+    <string name="action_save_vault">Save to Exports</string>
+    <string name="action_share_store_link">Share Store Link</string>
+    <string name="action_open_app">Open App</string>
+    <string name="action_app_settings">App Info</string>
+    <string name="action_copy_package">Copy package name</string>
+    <string name="action_copy_hash">Copy SHA-256 checksum</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_clear_cache">Clear share cache</string>
+    <string name="action_done">Done</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="empty_exports_title">No exported APKs yet</string>
+    <string name="empty_exports_subtitle">Save any installed app to your Exports vault to re-share offline or across platforms anytime.</string>
+    <string name="empty_search_title">No matching apps</string>
+    <string name="empty_search_subtitle">Try another name, package ID, or switch your filter chip.</string>
+    <string name="browse_installed_apps">Browse Apps</string>
+</resources>

@@ -1,0 +1,12 @@
+{
+  "name": "shareapk-universal-host",
+  "version": "1.0.0",
+  "description": "Standalone, universal, independent HTTPS host for ShareAPK transfers (zero dependencies).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

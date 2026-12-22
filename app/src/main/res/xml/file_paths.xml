@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="shared_apks" path="shared_apks/" />
+    <files-path name="exported_apks" path="exports/" />
+    <files-path name="received_files" path="received/" />
+    <files-path name="shared_files" path="shared_files/" />
+</paths>

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: shareapk-universal-host
+    runtime: node
+    rootDir: universal-host
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: SHAREAPK_PIN
+        generateValue: false
+        sync: false

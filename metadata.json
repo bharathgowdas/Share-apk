@@ -1,0 +1,6 @@
+{
+  "name": "ShareAPK",
+  "description": "Export and share installed Android apps as APKs, bundles, or universal ZIP archives across devices and platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
